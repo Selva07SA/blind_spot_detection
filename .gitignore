@@ -1,0 +1,8 @@
+myenv/
+__pycache__/
+*.pyc
+.git_backup_*/
+
+DANGER_*.jpg
+data/videos/processed_video.mp4
+src/yolov8s.pt
